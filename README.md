@@ -23,7 +23,7 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 - 💡 Interests: philosophy, economics, business, research, fine arts. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business, with a special interest in
 - Economics: Microeconomics, Macroeconomics, Quantitative Economics, Financial Economics, International Economics. 
-- philosophical logic, cognitive science, aesthetics, metaphysics, epistemology,  ethics (enviromental and bioethics) , political philosophy, philosophy of law. I also have a keen interest in creative writing and fine arts. 
+- philosophical logic (as to computer science), cognitive science, aesthetics, metaphysics, epistemology,  ethics (enviromental and bioethics) , political philosophy, philosophy of law. I also have a keen interest in creative writing and fine arts. 
 - 🤝 Open to: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
