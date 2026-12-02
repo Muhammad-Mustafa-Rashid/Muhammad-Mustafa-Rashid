@@ -18,7 +18,7 @@ I hold a Bachelor of Arts in Philosophy, Economics, an MBA, and an MA in Economi
 
 I’m especially interested in the intersection of ideas, society, decision-making, and meaningful progress. I enjoy learning, writing, and exploring how intellectual inquiry can inform both personal and professional life.
 
-- 🎓 Education: AB in Philosophy (law), Economics, MA in Economics and MBA. 
+- 🎓 Education: AB in Philosophy, Economics, MA in Economics and MBA. 
 - ✍️ Author: Published work in economics and philosophy
 - 💡 Interests: philosophy, economics, business, research, fine arts. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing and fine arts. 
