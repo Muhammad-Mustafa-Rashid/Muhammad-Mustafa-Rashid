@@ -13,5 +13,6 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 - 📫 Reach me: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
 Thanks for visiting my profile — I appreciate your time and interest.
+© 2026 [Muhammad Mustafa Rashid]. All rights reserved.
 
 ---
