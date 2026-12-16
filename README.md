@@ -1,5 +1,5 @@
 ## Hi there 👋
-I’m Muhammad Mustafa Rashid — a thinker, writer, and lifelong learner with a background in philosophy, economics, and business.
+I’m Muhammad Mustafa Rashid — an academic,  thinker, writer, and lifelong learner with a background in philosophy, economics, and business.
 
 I hold a Bachelor of Arts in Philosophy, Economics, an MBA, and an MA in Economics. I am also a published author in the fields of economics and philosophy, with work spanning critical thought, economic inquiry, ethics, law and human-centered analysis.
 
