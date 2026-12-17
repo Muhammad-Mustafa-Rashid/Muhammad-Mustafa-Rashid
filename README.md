@@ -1,4 +1,7 @@
 ## Hi there 👋
+<img width="6000" height="4000" alt="30-2" src="https://github.com/user-attachments/assets/7a83fbac-af8d-48a0-ab6b-295b62150200" />
+
+
 I’m Muhammad Mustafa Rashid — an academic,  thinker, writer, and lifelong learner with a background in philosophy, economics, and business.
 
 I hold a Bachelor of Arts in Philosophy, Economics, an MBA, and an MA in Economics. I am also a published author in the fields of economics and philosophy, with work spanning critical thought, economic inquiry, ethics, law and human-centered analysis.
