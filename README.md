@@ -12,7 +12,7 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 - ✍️ Author: Published work in economics and philosophy
 - 💡 Interests: philosophy, economics, business, research, fine arts. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing, media studies, fine arts and aesthetics.
-- 🤝 Interested: collaborations, writing opportunities, research discussions, and meaningful conversations
+- 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
 Thanks for visiting my profile — I appreciate your time and interest.
