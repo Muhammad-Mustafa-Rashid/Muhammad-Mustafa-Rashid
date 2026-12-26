@@ -13,7 +13,7 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 - 💡 Interests: philosophy, economics, business, research, fine arts. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing, media studies, fine arts and aesthetics.
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
-- 📫 Reach me: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
+- 📫 Reach me and fine more about me at my: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
 Having completed considerable coursework in Logic, Physics, Epistemology, Artificial Intelligence, Data Analysis and IT during both my undergraduate and graduate studies, allows me to the luxury of coding and working on computer science projects in my spare time.
 
