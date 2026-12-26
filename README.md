@@ -4,11 +4,13 @@
 
 I’m Muhammad Mustafa Rashid — an academic,  thinker, writer, and lifelong learner with a background in philosophy, economics, and business.
 
-I hold  an MBA, and an MA in Economics a Bachelor of Arts in Philosophy. I am also a published author in the fields of economics and philosophy, with work spanning critical thought, economic inquiry, ethics, law and human-centered analysis.
+I hold  an MBA, and an MA in Economics a BA in Philosophy. I am also a published author in the fields of economics and philosophy, with work spanning critical thought, economic inquiry, ethics, law and human-centered analysis.
 
 I’m especially interested in the intersection of ideas, society, decision-making, and meaningful progress. I enjoy learning, writing, and exploring how intellectual inquiry can inform both personal and professional life.
 
-- 🎓 Education: MBA.MA in Economics and AB in Philosophy, Economics. 
+Primary Research Interest: Moral Philosophy.
+
+- 🎓 Education: MBA.MA in Economics and AB in Philosophy.
 - ✍️ Author: Published work in economics and philosophy
 - 💡 Interests: philosophy, economics, business, research, fine arts. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing, media studies, fine arts and aesthetics.
