@@ -17,6 +17,8 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 
 ** I am an contributor to Boinc as I am an Alumnus of University of California. **
 
+Having completed considerable coursework in Logic, Physics, Epssitemology, Artificial Intelligence, Data Analysis and IT during both my undergraduate and graduate studies, allows me to the luxury of coding and working on computer science projects in my spare time. 
+
 
 Thanks for visiting my profile — I appreciate your time and interest.
 © 2026 [Muhammad Mustafa Rashid]. All rights reserved.
