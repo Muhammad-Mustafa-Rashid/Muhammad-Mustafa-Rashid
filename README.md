@@ -14,6 +14,8 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing, media studies, aestehtics and fince arts.
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
+- [google3dac21003cab8028.html](https://github.com/user-attachments/files/36853090/google3dac21003cab8028.html)
+
 
 Thanks for visiting my profile — I appreciate your time and interest.
 © 2026 [Muhammad Mustafa Rashid]. All rights reserved.
