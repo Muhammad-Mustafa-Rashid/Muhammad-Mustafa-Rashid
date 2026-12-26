@@ -15,9 +15,11 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
+Having completed considerable coursework in Logic, Physics, Epistemology, Artificial Intelligence, Data Analysis and IT during both my undergraduate and graduate studies, allows me to the luxury of coding and working on computer science projects in my spare time.
+
+
 ** I am an contributor to Boinc as I am an Alumnus of University of California. **
 
-Having completed considerable coursework in Logic, Physics, Epssitemology, Artificial Intelligence, Data Analysis and IT during both my undergraduate and graduate studies, allows me to the luxury of coding and working on computer science projects in my spare time. 
 
 
 Thanks for visiting my profile — I appreciate your time and interest.
