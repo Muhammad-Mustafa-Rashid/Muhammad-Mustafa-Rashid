@@ -8,17 +8,15 @@ I hold  an MBA, and an MA in Economics a BA in Philosophy. I am also a published
 
 I’m especially interested in the intersection of ideas, society, decision-making, and meaningful progress. I enjoy learning, writing, and exploring how intellectual inquiry can inform both personal and professional life.
 
-Primary Research Interest: Moral Philosophy.
 
 - 🎓 Education: MBA.MA in Economics and AB in Philosophy.
 - ✍️ Author: Published work in economics and philosophy
-- 💡 Interests: philosophy, economics, business, research, fine arts. 
+- 💡 Interests: philosophy, economics, business research, fine arts. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing, media studies, fine arts and aesthetics.
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me and fine more about me at my: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
 Having completed considerable coursework in Compuatational Logic, during my studies allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time.
-
 
 ** I am a contributor to Boinc as I am an Alumnus of University of California. **
 
