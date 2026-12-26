@@ -18,7 +18,7 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 Having completed considerable coursework in Logic, Physics, Epistemology, Artificial Intelligence, Data Analysis and IT during both my undergraduate and graduate studies, allows me to the luxury of coding and working on computer science projects in my spare time.
 
 
-** I am an contributor to Boinc as I am an Alumnus of University of California. **
+** I am a contributor to Boinc as I am an Alumnus of University of California. **
 
 
 
