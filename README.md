@@ -13,7 +13,7 @@ Primary Research Interest: Moral Philosophy.
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me and fine more about me at my: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
-Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time. I have been using a macintosh since I was a kid, I love video games and I am very comfortable spending extremely long hours on my computer. I have been ranked top in the world especially for games such as, Counterstrike, Red Alert, World of War Craft, Startcraft, Icewind Dale, Neverwinter nights, Baulders Gate. Nowadays I am logged into SWOTR The Old Republic where a young me exists since it inception. 
+Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time. I have been using a macintosh and pc  since I was a kid, I love video games and I am very comfortable spending extremely long hours on my computer. I have been ranked top in the world especially for games such as, Counterstrike, Red Alert, World of War Craft, Startcraft, Icewind Dale, Neverwinter nights, Baulders Gate, to name a few. Nowadays I am logged into SWOTR The Old Republic where a young me exists since it inception. 
 
 ** I am a contributor to Boinc as I am an Alumnus of University of California. **
 
