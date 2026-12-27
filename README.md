@@ -8,11 +8,6 @@ I hold  an MBA, and an MA in Economics and a  BA in Philosophy. I am also a publ
 
 I’m especially interested in the intersection of ideas, society, decision-making, and meaningful progress. I enjoy learning, writing, and exploring how intellectual inquiry can inform both personal and professional life.
 
-Primary Research Interest: Moral Philosophy.
-Secondary Research Interests: Computational Logic, Physics and General Sciences.
-Research Statement: Focuses on the intersection of Moral Philosophy, Business, Marketing, Economics, Finance, Fine Arts, Aesthetics and General Sciences. 
-
-
 - 🎓 Education: MBA.MA in Economics and AB in Philosophy.
 - ✍️ Author: Published work in economics and philosophy
 - 💡 Interests: philosophy, economics, business research, fine arts. 
@@ -27,5 +22,7 @@ Having completed considerable coursework in Computational Logic, allows me the l
 Thanks for visiting my profile — I appreciate your time and interest.
 
 © 2026 [Muhammad Mustafa Rashid]. All rights reserved.
+
+Artifex id quod iam in lapide inest liberat, potius quam voluntatem suam ei imponat.
 
 ---
