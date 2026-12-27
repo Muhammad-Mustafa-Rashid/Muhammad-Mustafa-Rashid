@@ -21,8 +21,9 @@ Having completed considerable coursework in Computational Logic, allows me the l
 
 Thanks for visiting my profile — I appreciate your time and interest.
 
+Artifex id quod iam in lapide inest liberat, potius quam voluntatem suam ei imponat.
+
 © 2026 [Muhammad Mustafa Rashid]. All rights reserved.
 
-Artifex id quod iam in lapide inest liberat, potius quam voluntatem suam ei imponat.
 
 ---
