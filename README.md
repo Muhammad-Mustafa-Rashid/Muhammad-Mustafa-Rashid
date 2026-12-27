@@ -15,7 +15,7 @@ I’m especially interested in the intersection of ideas, society, decision-maki
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me and fine more about me at my: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
-Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time. I have been using both a mactinsoh and pc, since I was a kid and I am comfortable with spending extremely long hours on my computer. Video Games are fun and I love them. I have ranked in the top rankings in the world for World of War Craft, Blizzard, Counter Strike, Red Alert, Starcraft, Icewind Dale, Neverwinter Night, Baulders Gate to name a few. Nowadays I am usually logged in at SWOTR the Old Republic, where a young me has existed since it's inception. 
+Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time. 
 
 ** I am a contributor to Boinc as I am an Alumnus of University of California. **
 
