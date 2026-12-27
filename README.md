@@ -9,7 +9,7 @@ I hold  an MBA, and an MA in Economics a BA in Philosophy. I am also a published
 I’m especially interested in the intersection of ideas, society, decision-making, and meaningful progress. I enjoy learning, writing, and exploring how intellectual inquiry can inform both personal and professional life.
 
 Primary Research Interest: Moral Philosophy.
-Research Statement: Focuses on the intersection of Moral Philosophy, Business, Economics and Finance. 
+Research Statement: Focuses on the intersection of Moral Philosophy, Business, Marketing, Economics, Finance and Fine Arts
 
 
 - 🎓 Education: MBA.MA in Economics and AB in Philosophy.
