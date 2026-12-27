@@ -13,7 +13,7 @@ Primary Research Interest: Moral Philosophy.
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me and fine more about me at my: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
-Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time. 
+Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time.  
 
 ** I am a contributor to Boinc as I am an Alumnus of University of California. **
 
