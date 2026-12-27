@@ -23,7 +23,9 @@ Thanks for visiting my profile — I appreciate your time and interest.
 
 Artifex id quod iam in lapide inest liberat, potius quam voluntatem suam ei imponat.
 
-© 2026 [Muhammad Mustafa Rashid]. All rights reserved.
+Copyright (c) 2026 Muhammad Mustafa Rashid
+
+This work is licensed under the [MIT License](LICENSE).
 
 
 ---
