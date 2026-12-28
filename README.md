@@ -22,8 +22,6 @@ Thanks for visiting my profile — I appreciate your time and interest.
 
 Artifex id quod iam in lapide inest liberat, potius quam voluntatem suam ei imponat. 
 
-Fiat Lux.
-
 Copyright (c) 2026 Muhammad Mustafa Rashid. All Rights Reserved. 
 
 
