@@ -8,7 +8,7 @@ Primary Research Interest: moral philosophy.
 
 - 🎓 Education: MBA.MA in Economics and BA in Philosophy.
 - ✍️ Author: Published work in economics and philosophy
-- 💡 Interests: philosophy, economics, business research, fine arts. 
+- 💡 Interests: philosophy, economics, business research, aesthetics. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing, media studies, fine  arts and aesthetics.
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me and fine more about me at my: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
