@@ -4,7 +4,7 @@
 
 I’m Muhammad Mustafa Rashid — an academic,  thinker, writer, and lifelong learner with a background in Business, Economics and Philosophy. I am also a published author in the fields of economics and philosophy, with work spanning critical thought, economic inquiry, ethics, law and human-centered analysis. I’m especially interested in the intersection of ideas, society, decision-making, and meaningful progress. I enjoy learning, writing, and exploring how intellectual inquiry can inform both personal and professional life.
 
-Primary Research Interest:
+Primary Research Interest: Moral philosophy. 
 
 - 🎓 Education: MBA.MA in Economics and AB in Philosophy.
 - ✍️ Author: Published work in economics and philosophy
@@ -13,7 +13,7 @@ Primary Research Interest:
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
 - 📫 Reach me and fine more about me at my: [[My Website](https://github.com/Muhammad-Mustafa-Rashid/website/wiki)]
 
-Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time. I have been using a macintosh and pc  since I was a kid, I love video games and I am very comfortable spending extremely long hours on my computer. I have been ranked top in the world especially for games such as, Counterstrike, Red Alert, World of War Craft, Startcraft, Icewind Dale, Neverwinter nights, Baulders Gate, to name a few. Nowadays I am logged into SWOTR The Old Republic where a young me exists since it inception. 
+Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time. I have been using a macintosh and pc since I was a kid, I love video games, and I am very comfortable spending extremely long hours on my computer. I have been ranked top in the world especially for games such as, Counterstrike, Red Alert, World of War Craft, Startcraft, Icewind Dale, Neverwinter nights, Baulders Gate, to name a few. Nowadays I am logged into SWOTR The Old Republic where a young me exists since it inception. 
 
 Thanks for visiting my profile — I appreciate your time and interest.
 
@@ -24,5 +24,5 @@ Fiat Lux.
 Copyright (c) 2026 Muhammad Mustafa Rashid. All Rights Reserved. 
 
 
-
+  
 ---
