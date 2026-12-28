@@ -18,6 +18,8 @@ Having completed considerable coursework in Computational Logic, allows me the l
 
 Thanks for visiting my profile — I appreciate your time and interest.
 
+**I am also a contributor to boinc as I am an alumnus of University of California**
+
 Artifex id quod iam in lapide inest liberat, potius quam voluntatem suam ei imponat. 
 
 Fiat Lux.
