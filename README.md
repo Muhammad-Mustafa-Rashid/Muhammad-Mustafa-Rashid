@@ -15,7 +15,7 @@ Primary Research Interest: Moral Philosophy.
 
 Having completed considerable coursework in Computational Logic, allows me the luxury of coding and working on computational projects and well as projects that are important to me in my free time. I have been using a macintosh and pc since I was a kid, I love video games, and I am very comfortable spending extremely long hours on my computer. I have been ranked top in the world especially for games such as, Counterstrike, Red Alert, World of War Craft, Startcraft, Icewind Dale, Neverwinter nights, Baulders Gate, to name a few. Nowadays I am logged into SWOTR The Old Republic where a young me exists since it inception. 
 
-**I am acontributor to Boinc as I am an alumnus of California and I agree with the scope of the project**
+**I am acontributor to Boinc as I agree with the scope of the project**
 
 Thanks for visiting my profile — I appreciate your time and interest.
 
