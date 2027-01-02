@@ -6,7 +6,7 @@ I’m Muhammad Mustafa Rashid — an academic,  thinker, writer, and lifelong le
 
 Primary Research Interest: Moral Philosophy. 
 
-- 🎓 Education: Graduate: MBA.MA in Economics, BA in Philosophy.
+- 🎓 Education: : MBA.MA in Economics, BA in Philosophy. Graduate Cert: Organizational Leadership
 - ✍️ Author: Published work in economics and philosophy
 - 💡 Interests: philosophy, economics, business research, aesthetics. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing, media studies, fine  arts and aesthetics.
