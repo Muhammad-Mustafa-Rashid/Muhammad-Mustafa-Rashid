@@ -2,12 +2,12 @@
 <img width="6000" height="4000" alt="30-2" src="https://github.com/user-attachments/assets/7a83fbac-af8d-48a0-ab6b-295b62150200" />
 
 
-I’m Muhammad Mustafa Rashid — an academic,  thinker, writer, and lifelong learner with a background in Business, Economics and Philosophy. I am also a published author in the fields of economics and philosophy, with work spanning critical thought, economic inquiry, ethics, law and human-centered analysis. I’m especially interested in the intersection of ideas, society, decision-making, and meaningful progress. I enjoy learning, writing, and exploring how intellectual inquiry can inform both personal and professional life.
+I’m Muhammad Mustafa Rashid — an academic,  thinker, writer, and lifelong learner with a background in Moral Philosophy. I am also a published author in the fields of economics and philosophy, with work spanning critical thought, economic inquiry, ethics, law and human-centered analysis. I’m especially interested in the intersection of ideas, society, decision-making, and meaningful progress. I enjoy learning, writing, and exploring how intellectual inquiry can inform both personal and professional life.
 
 Primary Research Interest: Moral Philosophy. 
 
 - 🎓 Education: : MBA.MA in Economics, BA in Philosophy. Graduate Cert: Organizational Leadership
-- ✍️ Author: Published work in economics and philosophy
+- ✍️ Author: Published works in moral philosophy
 - 💡 Interests: philosophy, economics, business research, aesthetics. 
 - 🌱 Currently learning: A variety of topics, related to philosophy, economics, business. I also have a keen interest in creative writing, media studies, fine  arts and aesthetics.
 - 🤝 Interested in: collaborations, writing opportunities, research discussions, and meaningful conversations
